@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Employee Setup Service — We Build Your AI Team</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; line-height: 1.6; background: #0a0a0a; color: #f5f5f5; }
+    .container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+    .hero { padding: 100px 0 80px; text-align: center; background: radial-gradient(ellipse at top, #1e1b4b 0%, #0a0a0a 70%); }
+    .hero h1 { font-size: 3rem; font-weight: 700; margin-bottom: 20px; line-height: 1.1; }
+    .hero h1 span { background: linear-gradient(135deg, #a78bfa, #7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { font-size: 1.25rem; color: #9ca3af; max-width: 600px; margin: 0 auto 40px; }
+    .btn { padding: 16px 32px; font-size: 1rem; font-weight: 600; border-radius: 8px; text-decoration: none; transition: all 0.2s; cursor: pointer; border: none; display: inline-block; }
+    .btn-primary { background: linear-gradient(135deg, #a78bfa, #7c3aed); color: #fff; }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(167, 139, 250, 0.4); }
+    .btn-secondary { background: #1f1f1f; color: #f5f5f5; border: 1px solid #333; }
+
+    .section { padding: 80px 0; }
+    .section-title { text-align: center; margin-bottom: 60px; }
+    .section-title h2 { font-size: 2rem; margin-bottom: 12px; }
+    .section-title p { color: #9ca3af; }
+
+    .workflows { display: grid; gap: 24px; }
+    .workflow-card { background: #111; border: 1px solid #222; border-radius: 16px; padding: 28px; }
+    .workflow-card:hover { border-color: #a78bfa; }
+    .workflow-header { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
+    .workflow-icon { width: 48px; height: 48px; background: linear-gradient(135deg, #a78bfa, #7c3aed); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; }
+    .workflow-title { font-size: 1.25rem; font-weight: 700; }
+    .workflow-desc { color: #9ca3af; margin-bottom: 16px; }
+    .workflow-steps { display: flex; flex-wrap: wrap; gap: 8px; }
+    .step { background: #1a1a1a; border: 1px solid #333; padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; color: #9ca3af; }
+
+    .pricing { background: #0f0f0f; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .price-card { background: #111; border: 1px solid #222; border-radius: 12px; padding: 32px; text-align: center; }
+    .price-card.featured { border-color: #a78bfa; position: relative; }
+    .price-card.featured::before { content: "Most Popular"; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: #a78bfa; color: #fff; font-size: 0.75rem; font-weight: 600; padding: 4px 12px; border-radius: 20px; }
+    .price { font-size: 2.5rem; font-weight: 700; color: #a78bfa; }
+    .price span { font-size: 1rem; color: #666; }
+    .price-card ul { list-style: none; margin: 20px 0; text-align: left; }
+    .price-card li { padding: 8px 0; color: #9ca3af; font-size: 0.9rem; }
+    .price-card li::before { content: "✓"; color: #a78bfa; margin-right: 10px; }
+
+    .pitch, .script, .process { background: #0f0f0f; }
+    .script-box { background: #111; border: 1px solid #222; border-radius: 12px; padding: 24px; margin-bottom: 20px; }
+    .script-label { font-size: 0.85rem; color: #a78bfa; margin-bottom: 12px; font-weight: 600; }
+    .script-text { color: #e5e5e5; line-height: 1.8; white-space: pre-line; }
+
+    .niches { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .niche { background: #111; border: 1px solid #222; border-radius: 12px; padding: 20px; text-align: center; }
+    .niche-icon { font-size: 2rem; margin-bottom: 8px; }
+    .niche-name { font-weight: 600; margin-bottom: 4px; }
+    .niche-desc { font-size: 0.85rem; color: #9ca3af; }
+
+    .cta-section { padding: 100px 0; text-align: center; background: radial-gradient(ellipse at bottom, #1e1b4b 0%, #0a0a0a 70%); }
+    .cta-section h2 { font-size: 2rem; margin-bottom: 16px; }
+    .cta-section p { color: #9ca3af; margin-bottom: 32px; }
+    footer { padding: 40px 0; text-align: center; border-top: 1px solid #222; color: #666; font-size: 0.9rem; }
+
+    @media (max-width: 768px) {
+      .pricing-grid, .niches { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="container">
+      <h1>Hire an AI Employee.<br><span>We'll Set It Up.</span></h1>
+      <p>We install and configure AI employees that work 24/7 — handling support, sales, and ops. You just manage them.</p>
+      <div class="cta-group">
+        <a href="#pricing" class="btn btn-primary">View Packages</a>
+        <a href="#contact" class="btn btn-secondary">Book a Call</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>What We Build</h2>
+        <p>5 automation workflows that save 10-15 hours/week.</p>
+      </div>
+      
+      <div class="workflows">
+        <div class="workflow-card">
+          <div class="workflow-header">
+            <div class="workflow-icon">🎧</div>
+            <div class="workflow-title">AI Support Agent</div>
+          </div>
+          <p class="workflow-desc">Automatically replies to customer questions, creates support tickets, and escalates when needed.</p>
+          <div class="workflow-steps">
+            <span class="step">Customer asks question</span>
+            <span class="step">AI answers from knowledge base</span>
+            <span class="step">Creates ticket if needed</span>
+            <span class="step">Logs to CRM</span>
+          </div>
+        </div>
+
+        <div class="workflow-card">
+          <div class="workflow-header">
+            <div class="workflow-icon">📈</div>
+            <div class="workflow-title">AI Sales Follow-Up</div>
+          </div>
+          <p class="workflow-desc">Nurtures leads automatically — sends follow-ups, qualifies prospects, books meetings.</p>
+          <div class="workflow-steps">
+            <span class="step">New lead enters CRM</span>
+            <span class="step">AI enriches with data</span>
+            <span class="step">Sends personalized sequence</span>
+            <span class="step">Books meeting</span>
+          </div>
+        </div>
+
+        <div class="workflow-card">
+          <div class="workflow-header">
+            <div class="workflow-icon">📧</div>
+            <div class="workflow-title">AI Inbox Manager</div>
+          </div>
+          <p class="workflow-desc">Categorizes emails, drafts responses, and surfaces only what needs your attention.</p>
+          <div class="workflow-steps">
+            <span class="step">New email arrives</span>
+            <span class="step">AI categorizes</span>
+            <span class="step">Drafts response</span>
+            <span class="step">You approve & send</span>
+          </div>
+        </div>
+
+        <div class="workflow-card">
+          <div class="workflow-header">
+            <div class="workflow-icon">📊</div>
+            <div class="workflow-title">AI CRM Auto-Logger</div>
+          </div>
+          <p class="workflow-desc">Automatically logs calls, notes, and updates to your CRM without manual entry.</p>
+          <div class="workflow-steps">
+            <span class="step">Call/meeting ends</span>
+            <span class="step">AI summarizes</span>
+            <span class="step">Logs to CRM</span>
+            <span class="step">Creates follow-up tasks</span>
+          </div>
+        </div>
+
+        <div class="workflow-card">
+          <div class="workflow-header">
+            <div class="workflow-icon">📅</div>
+            <div class="workflow-title">AI Booking Assistant</div>
+          </div>
+          <p class="workflow-desc">Handles appointment scheduling — checks calendar, proposes times, confirms bookings.</p>
+          <div class="workflow-steps">
+            <span class="step">Customer requests meeting</span>
+            <span class="step">AI checks calendar</span>
+            <span class="step">Proposes available times</span>
+            <span class="step">Books & sends confirmation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Who Needs This</h2>
+        <p>Best-fit niches for AI employees.</p>
+      </div>
+      <div class="niches">
+        <div class="niche">
+          <div class="niche-icon">🏠</div>
+          <div class="niche-name">Real Estate</div>
+          <div class="niche-desc">Lead follow-up, showing scheduling</div>
+        </div>
+        <div class="niche">
+          <div class="niche-icon">⚖️</div>
+          <div class="niche-name">Law Firms</div>
+          <div class="niche-desc">Case intake, client communication</div>
+        </div>
+        <div class="niche">
+          <div class="niche-icon">🧑‍💼</div>
+          <div class="niche-name">Agencies</div>
+          <div class="niche-desc">Lead gen, reporting, client updates</div>
+        </div>
+        <div class="niche">
+          <div class="niche-icon">🏪</div>
+          <div class="niche-name">Local Biz</div>
+          <div class="niche-desc">Appointments, reviews, quotes</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-title">
+        <h2>Pricing</h2>
+        <p>One-time setup + optional monthly maintenance.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Starter</h3>
+          <div class="price">$497<span> one-time</span></div>
+          <ul><li>1 AI workflow</li><li>Basic setup</li><li>Email integration</li><li>30-day support</li></ul>
+          <a href="#contact" class="btn btn-secondary">Get Started</a>
+        </div>
+        <div class="price-card featured">
+          <h3>Growth</h3>
+          <div class="price">$1,497<span> one-time</span></div>
+          <ul><li>3 AI workflows</li><li>Full setup</li><li>CRM integration</li><li>Slack notifications</li><li>60-day support</li></ul>
+          <a href="#contact" class="btn btn-primary">Get Started</a>
+        </div>
+        <div class="price-card">
+          <h3>Pro</h3>
+          <div class="price">$2,997<span> one-time</span></div>
+          <ul><li>5+ AI workflows</li><li>Everything included</li><li>Custom training</li><li>Priority support</li><li>Monthly optimization</li></ul>
+          <a href="#contact" class="btn btn-secondary">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="script section" id="pitch">
+    <div class="container">
+      <div class="section-title">
+        <h2>Sales Pitch</h2>
+        <p>Copy you can use right now.</p>
+      </div>
+      <div class="script-box">
+        <div class="script-label">Cold Email Subject Line</div>
+        <div class="script-text">Quick question about your leads</div>
+      </div>
+      <div class="script-box">
+        <div class="script-label">Cold Email</div>
+        <div class="script-text">Hey {{Name}},
+
+Quick question — how fast does your team respond to new leads?
+
+We set up AI employees for businesses like yours that automatically:
+- Reply to inquiries instantly (even at 2am)
+- Follow up with leads so nothing slips through
+- Book meetings without back-and-forth
+
+Most clients save 10-15 hours/week. Would you be open to a 5-minute demo?
+
+Best,
+[Your Name]</div>
+      </div>
+      <div class="script-box">
+        <div class="script-label">Discovery Call Script</div>
+        <div class="script-text">1. "What's your biggest time drain right now?"
+2. "How many leads come in per week?"
+3. "What happens if you miss a lead?"
+4. "If we could save you 10 hours this month, what would you do with that time?"
+5. "Let's get this set up for you."</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="section-title">
+        <h2>How It Works</h2>
+        <p>From signup to live AI in 48 hours.</p>
+      </div>
+      <div class="workflows">
+        <div class="workflow-card">
+          <div class="workflow-header">
+            <div class="workflow-icon">1</div>
+            <div class="workflow-title">Discovery Call</div>
+          </div>
+          <p class="workflow-desc">We learn your business, identify automation opportunities, and propose solutions.</p>
+        </div>
+        <div class="workflow-card">
+          <div class="workflow-header">
+            <div class="workflow-icon">2</div>
+            <div class="workflow-title">Build</div>
+          </div>
+          <p class="workflow-desc">We build and configure your AI workflows (24-48 hours).</p>
+        </div>
+        <div class="workflow-card">
+          <div class="workflow-header">
+            <div class="workflow-icon">3</div>
+            <div class="workflow-title">Test</div>
+          </div>
+          <p class="workflow-desc">You test everything. We refine until it's perfect.</p>
+        </div>
+        <div class="workflow-card">
+          <div class="workflow-header">
+            <div class="workflow-icon">4</div>
+            <div class="workflow-title">Go Live</div>
+          </div>
+          <p class="workflow-desc">AI goes live. You manage it. We provide ongoing support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section" id="contact">
+    <div class="container">
+      <h2>Ready to Hire?</h2>
+      <p>Book a free 15-minute call. No pressure.</p>
+      <a href="#" class="btn btn-primary">Book a Call</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 AI Employee Setup Service.</p>
+    </div>
+  </footer>
+</body>
+</html>
